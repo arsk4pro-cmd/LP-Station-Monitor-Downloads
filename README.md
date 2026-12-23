@@ -2,17 +2,17 @@
 
 Official Windows downloads and beta release notes for LP Station Monitor by Michael Wise, K4PRO. Independent software for TelePost LP-500 and LP-700 instruments.
 
-## Current beta: v0.20
+## Current beta: 2.0 Beta 6
 
-- [Download v0.20 Beta for Windows x64 (ZIP)](https://github.com/arsk4pro-cmd/LP-Station-Monitor-Downloads/releases/download/v0.20-beta/LP-Station-Monitor-v0.20-beta-win-x64.zip)
-- [Release notes and checksum](https://github.com/arsk4pro-cmd/LP-Station-Monitor-Downloads/releases/tag/v0.20-beta)
+- [Download LP Station Monitor 2.0 Beta 6 for Windows x64 (ZIP)](https://github.com/arsk4pro-cmd/LP-Station-Monitor-Downloads/releases/download/v2.0.0-beta.6/LP-Station-Monitor-2.0-Beta6-win-x64.zip)
+- [Release notes and checksum](https://github.com/arsk4pro-cmd/LP-Station-Monitor-Downloads/releases/tag/v2.0.0-beta.6)
 - [All releases](https://github.com/arsk4pro-cmd/LP-Station-Monitor-Downloads/releases)
 
 ## Installation
 
 1. Download and extract the release ZIP.
 2. Close other applications using the meter's USB connection.
-3. Run `LP Station Monitor.exe`. No separate .NET installation is required.
+3. Run `LP Station Monitor 2.exe`. No separate .NET installation is required.
 
 This is an unsigned, self-contained 64-bit Windows executable.
 
